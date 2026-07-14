@@ -1,0 +1,5 @@
+vault_notebook_mapping.json
+__pycache__/
+.venv/
+.env
+*.log

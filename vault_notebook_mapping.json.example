@@ -1,0 +1,14 @@
+{
+  "vaults": [
+    {
+      "name": "MyVault",
+      "path": "/absolute/path/to/my/obsidian/vault",
+      "notebook_id": "your-notebooklm-notebook-uuid-here",
+      "notebook_name": "My NotebookLM Notebook Name"
+    }
+  ],
+  "obsidian_api": {
+    "url": "https://127.0.0.1:27124",
+    "key": "your-obsidian-local-rest-api-key-here"
+  }
+}
